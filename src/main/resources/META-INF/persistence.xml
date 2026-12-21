@@ -8,6 +8,8 @@
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
 
         <class>com.gl.model.Etudiant</class>
+        <class>com.gl.model.Role</class>
+        <class>com.gl.model.Classe</class>
 
         <properties>
             <!-- Paramètres de connexion MYSQL -->
